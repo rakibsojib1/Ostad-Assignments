@@ -15,10 +15,10 @@ class ListOfFoodRecipes {
 
   Map<String, dynamic> toJson() {
     final Map<String, dynamic> data = <String, dynamic>{};
-    data['id'] = this.id;
-    data['title'] = this.title;
-    data['description'] = this.description;
-    data['calories'] = this.calories;
+    data['id'] = id;
+    data['title'] = title;
+    data['description'] = description;
+    data['calories'] = calories;
     return data;
   }
 }
